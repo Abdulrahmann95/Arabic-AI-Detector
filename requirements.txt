@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+accelerate
+sentencepiece
+protobuf
+safetensors
+numpy
+huggingface_hub
